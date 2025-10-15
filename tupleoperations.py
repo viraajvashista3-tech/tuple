@@ -1,0 +1,11 @@
+tup0 = (4,"Hi",0.012,"Book",43,True)
+print(tup0)
+tup1 = (1,6,2,19,63,21)
+x = min(tup1)
+print(x)
+y = (9,)
+print(tup1 + y)
+
+z = (9,4,3,4,3,4,9,4,9)
+print(z.count(9))
+print(z[2:7])
